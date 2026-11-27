@@ -14,7 +14,7 @@ export default function ProductsPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState("All products");
 
-  const categories = ["All products", "Spices", "Pulses", "Grains"];
+  const categories = ["All products", "Spices", "Pulses", "Grains", "Guar Gum Powder"];
   const filteredProducts = useMemo(() => {
     const normalizedQuery = searchQuery.trim().toLowerCase();
 
@@ -40,8 +40,8 @@ export default function ProductsPage() {
             <p className="eyebrow">Our product range</p>
             <h1 className="section-title mt-3">Products from India</h1>
             <p className="section-copy max-w-2xl">
-              Explore our range of spices, grains and pulses. Contact us to
-              discuss product specifications, grades and availability.
+              Explore our range of spices, grains, pulses and guar gum powder.
+              Contact us to discuss product specifications, grades and availability.
             </p>
           </Reveal>
         </section>

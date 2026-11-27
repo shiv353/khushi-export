@@ -84,7 +84,7 @@ export const metadata: Metadata = {
     images: ["/images/hero.jpg"],
   },
   icons: {
-    icon: "/images/khushi-exim-mark.png",
+    icon: "/images/khushi-exim-logo.png",
   },
 };
 

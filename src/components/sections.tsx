@@ -317,8 +317,8 @@ export function ProductSection() {
             </p>
             <h2 className="section-title mt-3">Explore our products</h2>
             <p className="section-copy max-w-xl">
-              Explore our Indian spice selection, and contact us for current
-              product details on grains and pulses.
+              Explore our spices, grains, pulses and guar gum powder, and
+              contact us for current product specifications and availability.
             </p>
           </div>
           <Button asChild variant="outline">
@@ -344,7 +344,7 @@ export function ProductSection() {
           ))}
         </div> */}
         <div
-          className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
+          className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
           data-reveal-sequence="row"
           data-reveal-columns="3"
         >
