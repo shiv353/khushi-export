@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import { company } from "@/data/company";
 import { absoluteUrl, siteMetadataBase, siteUrl } from "@/lib/seo";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
 import "./globals.css";
 
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair", display: "swap" });
@@ -99,6 +100,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           }}
         />
         {children}
+        <WhatsAppButton />
       </body>
     </html>
   );

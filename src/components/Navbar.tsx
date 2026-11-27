@@ -21,20 +21,20 @@ export function Navbar() {
           className="flex items-center gap-3"
           aria-label={`${company.name} home`}
         >
-          <span className="relative size-11 shrink-0">
+          <span className="relative size-14 shrink-0">
             <Image
               src="/images/khushi-exim-logo.png"
               alt=""
               fill
-              sizes="44px"
+              sizes="56px"
               className="object-contain"
             />
           </span>
           <span className="leading-none">
-            <span className="block font-display text-[19px] font-semibold tracking-tight text-forest">
+            <span className="block font-display text-[21px] font-semibold tracking-tight text-forest">
               {company.name}
             </span>
-            <span className="mt-1 block text-[8px] font-bold uppercase tracking-[.18em] text-charcoal/65">
+            <span className="mt-1 block text-[9px] font-bold uppercase tracking-[.18em] text-charcoal/65">
               {company.tagline}
             </span>
           </span>
@@ -49,7 +49,7 @@ export function Navbar() {
                 key={item.label}
                 href={item.href.startsWith("/") ? item.href : `/${item.href}`}
                 aria-current={(pathname === "/products" && item.label === "Products") || (pathname === "/about" && item.label === "About Us") || (pathname === "/certificate" && item.label === "Certification") || (pathname === "/" && item.label === "Home") ? "page" : undefined}
-                className={`nav-underline text-[11px] font-semibold transition-colors hover:text-forest ${(pathname === "/products" && item.label === "Products") || (pathname === "/about" && item.label === "About Us") || (pathname === "/certificate" && item.label === "Certification") || (pathname === "/" && item.label === "Home") ? "is-active text-forest" : "text-charcoal/75"}`}
+                className={`nav-underline text-[12px] font-semibold transition-colors hover:text-forest ${(pathname === "/products" && item.label === "Products") || (pathname === "/about" && item.label === "About Us") || (pathname === "/certificate" && item.label === "Certification") || (pathname === "/" && item.label === "Home") ? "is-active text-forest" : "text-charcoal/75"}`}
               >
                 {item.label}
               </Link>
@@ -57,7 +57,7 @@ export function Navbar() {
               <Link
                 key={item.label}
                 href={item.href.startsWith("/") ? item.href : `/${item.href}`}
-                className="text-[11px] font-semibold text-charcoal/75 transition-colors hover:text-forest"
+                className="text-[12px] font-semibold text-charcoal/75 transition-colors hover:text-forest"
               >
                 {item.label}
               </Link>

@@ -50,7 +50,7 @@ export const productCategories = [
 ];
 
 export const catalogProducts: Product[] = [
-  { name: "Turmeric", category: "Spices", description: "Golden turmeric selected for its vibrant colour, warm aroma and dependable quality.", image: "/images/turmeric.jpg", alt: "Golden turmeric roots and powder" },
+  { name: "Turmeric (Whole)", category: "Spices", description: "Golden turmeric selected for its vibrant colour, warm aroma and dependable quality.", image: "/images/turmeric.jpg", alt: "Golden turmeric roots and powder" },
   { name: "Red Chilli", category: "Spices", description: "Dried red chillies with bold colour and a distinctive, balanced heat.", image: "/images/chilli.jpg", alt: "Dried red Indian chillies" },
   { name: "Black Pepper", category: "Spices", description: "Aromatic peppercorns with a sharp, warming flavour for global food markets.", image: "/images/pepper.jpg", alt: "Black peppercorns" },
   { name: "Green Cardamom", category: "Spices", description: "Fragrant green pods prized for their sweet, complex aroma.", image: "/images/cardamom.jpg", alt: "Green cardamom pods" },

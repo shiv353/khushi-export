@@ -96,7 +96,7 @@ export function HeroSection() {
       <div className="section-wrap relative z-10 w-full py-24 md:py-32">
         <Reveal className="max-w-3xl">
           <p className="mb-6 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[.22em] text-white/80">
-            <span className="h-px w-9 bg-gold" /> {company.name} · India
+            {/* <span className="h-px w-9 bg-gold" /> {company.name} · India */}
           </p>
           <h1 className="max-w-3xl font-display text-5xl leading-[1.06] tracking-tight text-ivory sm:text-6xl md:text-7xl">
             The richness of Indian spices.
