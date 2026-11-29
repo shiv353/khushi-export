@@ -27,7 +27,7 @@ export default function AboutPage() {
         <section className="bg-forest-deep py-14 text-center text-ivory md:py-20">
           <div className="section-wrap">
             <p className="eyebrow !text-white/80">About Khushi Exim</p>
-            <h1 className="mx-auto mt-3 max-w-4xl font-display text-4xl leading-tight tracking-tight text-ivory md:text-6xl">Rooted in India. <span className="italic text-white/80">Connected to the world.</span></h1>
+            <h1 className="mx-auto mt-3 max-w-4xl font-display text-4xl leading-tight tracking-tight text-ivory md:text-6xl">Rooted in India. Connected to the World.</h1>
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-ivory/70 md:text-base">A Gujarat-based export partner bringing care, clarity and a sense of place to every conversation.</p>
           </div>
         </section>
@@ -101,19 +101,21 @@ export default function AboutPage() {
                 </div>
               </div>
             </Reveal>
-            <Reveal className="border border-charcoal/10 bg-white p-7 md:p-10">
+            <Reveal className="border border-charcoal/10 bg-white p-7 shadow-soft md:p-10">
               <div className="flex items-start gap-4">
                 <span className="flex size-11 shrink-0 items-center justify-center border border-terracotta/20 bg-white text-terracotta">
                   <Sprout size={22} strokeWidth={1.7} />
                 </span>
-                <div>
-                  <h3 className="font-display text-xl font-semibold text-forest md:text-2xl">Our parent business</h3>
-                  <p className="mt-3 text-sm leading-7 text-charcoal/70">Established in 2003, Patel Piyushkumar Kantilal has developed extensive experience in domestic agricultural trading, with a core focus on cumin seeds (Jeera) and Isabgol (Psyllium Husk).</p>
+                <div className="min-w-0 flex-1">
+                  <p className="text-[10px] font-bold uppercase tracking-label text-charcoal/55">A foundation built since 2003</p>
+                  <h3 className="mt-2 font-display text-xl font-semibold text-forest md:text-2xl">Our parent business</h3>
+                  <p className="mt-4 text-sm leading-7 text-charcoal/70">Established in 2003, Patel Piyushkumar Kantilal has developed extensive experience in domestic agricultural trading, with a core focus on cumin seeds (Jeera) and Isabgol (Psyllium Husk).</p>
+                  <p className="mt-5 text-sm leading-7 text-charcoal/70">Operating from the Agricultural Produce Market Committee (APMC), Unjha - one of India&apos;s prominent hubs for agricultural commodities and spices - the business has built practical knowledge of commodity sourcing, quality standards, market dynamics and customer relationships.</p>
+                  <div className="mt-7 border-t border-charcoal/15 pt-5">
+                    <p className="text-[10px] font-bold uppercase tracking-label text-charcoal/55">The next chapter</p>
+                    <p className="mt-2 text-sm leading-7 text-charcoal/75">Khushi Exim represents the next stage of this journey: an associated venture created to expand the product portfolio and explore opportunities in international import and export, while carrying forward the experience and established business values of its parent business.</p>
+                  </div>
                 </div>
-              </div>
-              <p className="mt-6 text-sm leading-7 text-charcoal/70">Operating from the Agricultural Produce Market Committee (APMC), Unjha — one of India&apos;s prominent hubs for agricultural commodities and spices — the business has built practical knowledge of commodity sourcing, quality standards, market dynamics and customer relationships.</p>
-              <div className="mt-7 border-l-2 border-gold pl-5">
-                <p className="text-sm leading-7 text-charcoal/75">Khushi Exim represents the next stage of this journey: an associated venture created to expand the product portfolio and explore opportunities in international import and export, while carrying forward the experience and established business values of its parent business.</p>
               </div>
             </Reveal>
           </div>

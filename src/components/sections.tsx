@@ -99,11 +99,9 @@ export function HeroSection() {
             {/* <span className="h-px w-9 bg-gold" /> {company.name} · India */}
           </p>
           <h1 className="max-w-3xl font-display text-5xl leading-[1.06] tracking-tight text-ivory sm:text-6xl md:text-7xl">
-            The richness of Indian spices.
+            The Richness of Indian Spices.
             <br />
-            <em className="font-normal text-white/80">
-              Delivered to the world.
-            </em>
+            Delivered to the World.
           </h1>
           <p className="mt-7 max-w-xl text-sm leading-7 text-ivory/75 md:text-base">
             Discover authentic Indian spices, thoughtfully sourced for
@@ -210,11 +208,11 @@ export function AboutSection({ standalone = false }: { standalone?: boolean }) {
           <p className="eyebrow">A new chapter in a storied tradition</p>
           {standalone ? (
             <h2 className="section-title mt-4 max-w-2xl">
-              Khushi Exim — bringing India’s finest spices, grains &amp; pulses to the world.
+              Khushi Exim - bringing India’s finest spices, grains &amp; pulses to the world.
             </h2>
           ) : (
             <h2 className="section-title mt-4 max-w-2xl">
-            Khushi Exim — bringing India’s finest spices, grains & pulses to the world.
+            Khushi Exim - bringing India’s finest spices, grains & pulses to the world.
             </h2>
           )}
           <p className="section-copy">

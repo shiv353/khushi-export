@@ -37,7 +37,7 @@ const credentials = [
   },
   {
     category: "Export documentation",
-    title: "DGFT — Importer-Exporter Code",
+    title: "DGFT - Importer-Exporter Code",
     note: "IEC • GNEPP7690L",
     src: "/images/DGFT.png",
     preview: "/images/certificate-previews/iec-code.png",

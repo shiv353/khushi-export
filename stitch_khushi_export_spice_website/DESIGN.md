@@ -132,7 +132,7 @@ spacing:
 ---
 
 ## Brand & Style
-The design system reflects a luxury B2B agricultural export standard—grounded in authentic Indian provenance while speaking fluently to high-end global buyers, procurement heads, and culinary distributors. The aesthetic balances heritage craftsmanship with modern trade precision.
+The design system reflects a luxury B2B agricultural export standard-grounded in authentic Indian provenance while speaking fluently to high-end global buyers, procurement heads, and culinary distributors. The aesthetic balances heritage craftsmanship with modern trade precision.
 
 Drawing heavily from editorial luxury and understated classical minimalism, the interface relies on deep botanical greens, tactile spice undertones, warm ivory backdrops, and muted brass details. It avoids clinical corporate austerity in favor of quiet wealth, transparency, and agronomic dignity.
 
