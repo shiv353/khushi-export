@@ -315,7 +315,7 @@ export function ProductSection() {
             </p>
             <h2 className="section-title mt-3">Explore our products</h2>
             <p className="section-copy max-w-xl">
-              Explore our spices, grains, pulses and guar gum powder, and
+              Explore our spices, grains, pulses and powders, and
               contact us for current product specifications and availability.
             </p>
           </div>

@@ -32,21 +32,21 @@ export const products: Product[] = [
     alt: "Assorted pulses",
   },
   {
-    name: "Guar Gum Powder",
-    category: "Guar Gum Powder",
+    name: "Powder",
+    category: "Powder",
     description:
-      "A plant-based thickener for food and industrial applications. Contact us to discuss specifications and availability.",
-    image: "/images/Guar%20gum%20powder.jpeg",
-    alt: "Bowl of fine guar gum powder",
+      "Ground spices and guar gum powder for culinary and industrial applications.",
+    image: "/images/spices.avif",
+    alt: "An assortment of Indian spices and powders",
   },
 ];
 
 export const productCategories = [
   "All products",
-  "Whole spices",
-  "Ground & whole",
-  "Seeds & aromatics",
-  "Specialty spices",
+  "Spices",
+  "Pulses",
+  "Grains",
+  "Powder",
 ];
 
 export const catalogProducts: Product[] = [
@@ -74,5 +74,8 @@ export const catalogProducts: Product[] = [
   { name: "Pearl Millet (Bajra)", category: "Grains", description: "Nutritious pearl millet supplied with consistent quality for food and processing needs.", image: "/images/Bajra.webp", alt: "Pearl millet or bajra" },
   { name: "Sorghum (Jowar)", category: "Grains", description: "Sorghum grains suitable for food products, milling and dependable bulk supply.", image: "/images/Jowar.webp", alt: "Sorghum or jowar" },
   { name: "Finger Millet (Ragi)", category: "Grains", description: "Nutritious finger millet grains for traditional foods and value-added processing.", image: "/images/Ragi.jpeg", alt: "Finger millet or ragi" },
-  { name: "Guar Gum Powder", category: "Guar Gum Powder", description: "A plant-based thickener for food and industrial applications. Contact us to discuss specifications and availability.", image: "/images/Guar%20gum%20powder.jpeg", alt: "Bowl of fine guar gum powder" },
+  { name: "Guar Gum Powder", category: "Powder", description: "A plant-based thickener for food and industrial applications. Contact us to discuss specifications and availability.", image: "/images/Guar%20gum%20powder.jpeg", alt: "Bowl of fine guar gum powder" },
+  { name: "Chilli Powder", category: "Powder", description: "Finely ground chilli with bold colour and a balanced heat for food preparations.", image: "/images/chilli%20powder.avif", alt: "Red chilli powder" },
+  { name: "Coriander Powder", category: "Powder", description: "Ground coriander with a warm, citrusy aroma for cooking and spice blends.", image: "/images/coriander%20powder.jpeg", alt: "Ground coriander powder" },
+  { name: "Turmeric Powder", category: "Powder", description: "Golden turmeric powder valued for its vibrant colour, warm aroma and dependable quality.", image: "/images/turmeric%20powder.avif", alt: "Golden turmeric powder" },
 ];
