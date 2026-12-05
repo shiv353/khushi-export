@@ -1,13 +1,19 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
 import { useHydratedReducedMotion } from "@/lib/useHydratedReducedMotion";
+
+type MapMarker = {
+  lat: number;
+  lng: number;
+  label?: string;
+  detail?: string;
+};
 
 interface MapProps {
   dots?: Array<{
-    start: { lat: number; lng: number; label?: string; detail?: string };
-    end: { lat: number; lng: number; label?: string; detail?: string };
+    start: MapMarker;
+    end: MapMarker;
   }>;
   lineColor?: string;
   backgroundColor?: string;
@@ -44,8 +50,6 @@ export default function WorldMap({
   backgroundColor = "#FFFFFF",
 }: MapProps) {
   const reduceMotion = useHydratedReducedMotion();
-  const [hoveredMarker, setHoveredMarker] = useState<string | null>(null);
-  const [selectedMarker, setSelectedMarker] = useState<string | null>(null);
 
   const projectPoint = (lat: number, lng: number) => {
     const x =
@@ -70,42 +74,34 @@ export default function WorldMap({
   };
 
   const renderMarker = (
-    marker: { lat: number; lng: number; label?: string; detail?: string },
+    marker: MapMarker,
     markerId: string,
     isOrigin = false,
   ) => {
     const point = projectPoint(marker.lat, marker.lng);
-    const tooltipWidth = 176;
-    const tooltipX = Math.max(8, Math.min(800 - tooltipWidth - 8, point.x - tooltipWidth / 2));
-    const tooltipY = Math.max(8, point.y - 58);
-    const isVisible = hoveredMarker === markerId || selectedMarker === markerId;
     const markerColor = isOrigin ? "#173D2B" : lineColor;
+    const labelLayout: Record<string, { x: number; y: number; anchor: "start" | "end" }> = {
+      "United States": { x: point.x + 9, y: point.y - 8, anchor: "start" },
+      "United Kingdom": { x: point.x - 9, y: point.y - 10, anchor: "end" },
+      Germany: { x: point.x + 9, y: point.y + 17, anchor: "start" },
+      "United Arab Emirates": { x: point.x - 9, y: point.y - 7, anchor: "end" },
+      India: { x: point.x + 10, y: point.y + 19, anchor: "start" },
+      Singapore: { x: point.x + 9, y: point.y + 3, anchor: "start" },
+      Japan: { x: point.x - 9, y: point.y - 7, anchor: "end" },
+    };
+    const label = marker.label ?? "Map marker";
+    const labelPosition = labelLayout[label] ?? {
+      x: point.x + 9,
+      y: point.y - 8,
+      anchor: "start" as const,
+    };
 
     return (
       <g
         key={markerId}
-        className="pointer-events-auto cursor-pointer outline-none"
-        role="button"
-        tabIndex={0}
-        aria-label={`${marker.label ?? "Map marker"}${marker.detail ? `, ${marker.detail}` : ""}`}
-        aria-pressed={selectedMarker === markerId}
-        onPointerEnter={() => setHoveredMarker(markerId)}
-        onPointerLeave={() => setHoveredMarker(null)}
-        onFocus={() => setHoveredMarker(markerId)}
-        onBlur={() => setHoveredMarker(null)}
-        onClick={() =>
-          setSelectedMarker((current) => current === markerId ? null : markerId)
-        }
-        onKeyDown={(event) => {
-          if (event.key === "Escape") {
-            setSelectedMarker(null);
-          } else if (event.key === "Enter" || event.key === " ") {
-            event.preventDefault();
-            setSelectedMarker((current) => current === markerId ? null : markerId);
-          }
-        }}
+        className="pointer-events-none"
+        aria-label={`${label}${marker.detail ? `, ${marker.detail}` : ""}`}
       >
-        <circle cx={point.x} cy={point.y} r="12" fill="transparent" />
         <circle
           cx={point.x}
           cy={point.y}
@@ -141,38 +137,35 @@ export default function WorldMap({
             />
           </circle>
         )}
-        {isVisible && (
-          <g className="pointer-events-none">
-            <rect
-              x={tooltipX}
-              y={tooltipY}
-              width={tooltipWidth}
-              height="44"
-              rx="4"
-              fill="#0D281D"
-              stroke="#28633D"
-              strokeOpacity=".7"
-            />
-            <text
-              x={tooltipX + 10}
-              y={tooltipY + 18}
-              fill="#FFFFFF"
-              fontSize="11"
-              fontWeight="600"
-            >
-              {marker.label ?? "Map marker"}
-            </text>
-            {marker.detail && (
-              <text
-                x={tooltipX + 10}
-                y={tooltipY + 34}
-                fill="#B8D3C0"
-                fontSize="9"
-              >
-                {marker.detail}
-              </text>
-            )}
-          </g>
+        <text
+          x={labelPosition.x}
+          y={labelPosition.y}
+          textAnchor={labelPosition.anchor}
+          fill="#0D281D"
+          fontSize="12"
+          fontWeight="700"
+          paintOrder="stroke"
+          stroke={backgroundColor}
+          strokeWidth="3"
+          strokeLinejoin="round"
+        >
+          {label}
+        </text>
+        {marker.detail && (
+          <text
+            x={labelPosition.x}
+            y={labelPosition.y + 12}
+            textAnchor={labelPosition.anchor}
+            fill="#28633D"
+            fontSize="10"
+            fontWeight="500"
+            paintOrder="stroke"
+            stroke={backgroundColor}
+            strokeWidth="3"
+            strokeLinejoin="round"
+          >
+            {marker.detail}
+          </text>
         )}
       </g>
     );
@@ -193,7 +186,7 @@ export default function WorldMap({
       <svg
         viewBox="0 0 800 400"
         role="group"
-        aria-label="Illustrative export connections from Unjha, India. Focus, hover over, or tap a marker to see its location."
+        aria-label="Illustrative export connections from Unjha, India. Country and city labels are always visible."
         className="pointer-events-none absolute inset-0 h-full w-full select-none"
       >
         {dots.map((dot, i) => {
