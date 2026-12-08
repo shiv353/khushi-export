@@ -29,6 +29,7 @@ const structuredData = {
         streetAddress: company.address.slice(0, 3).join(" "),
         addressLocality: "Unjha",
         addressRegion: "Gujarat",
+        postalCode: "384170",
         addressCountry: "IN",
       },
       contactPoint: company.phones.map((phone) => ({

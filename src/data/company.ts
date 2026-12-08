@@ -13,6 +13,6 @@ export const company = {
     "Shantam Estate, Highway Road,",
     "Opp. Reliance Petrol Pump,",
     "Nr. Kanku Weighbridge,",
-    "Unjha, Gujarat, India",
+    "Unjha, Gujarat 384170, India",
   ],
 };

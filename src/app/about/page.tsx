@@ -35,7 +35,7 @@ export default function AboutPage() {
           <div className="section-wrap">
             <Reveal className="mx-auto max-w-3xl text-center">
               <p className="eyebrow">What guides us</p>
-              <h2 className="section-title mt-3">Good trade grows from good values</h2>
+              <h2 className="section-title mt-3">Good Trade Grows from Good Values</h2>
             </Reveal>
             <div className="mt-10 grid border-y border-charcoal/10 sm:grid-cols-2 lg:grid-cols-4">
               {[
@@ -63,7 +63,7 @@ export default function AboutPage() {
           <div className="section-wrap">
             <Reveal className="mx-auto max-w-3xl text-center">
               <p className="eyebrow !text-white/80">From enquiry to export</p>
-              <h2 className="section-title mt-3 !text-white">A considered journey, from first conversation onward</h2>
+              <h2 className="section-title mt-3 !text-white">A Considered Journey, from First Conversation Onward</h2>
               <p className="section-copy mx-auto !text-white/70">A simple, collaborative process shaped around your requirements.</p>
             </Reveal>
             <div className="mt-12 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
@@ -88,7 +88,7 @@ export default function AboutPage() {
           <div className="section-wrap grid items-center gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
             <Reveal>
               <p className="eyebrow">Our established foundation</p>
-              <h2 className="section-title mt-3">Built on experience in agricultural trade</h2>
+              <h2 className="section-title mt-3">Built on Experience in Agricultural Trade</h2>
               <p className="section-copy">Khushi Exim is an associated export venture of <strong className="font-semibold text-forest">Patel Piyushkumar Kantilal</strong>, an established agricultural commodity trading business based at APMC Unjha in Gujarat.</p>
               <div className="mt-8 grid grid-cols-2 gap-px overflow-hidden border border-charcoal/10 bg-charcoal/10">
                 <div className="bg-white p-5 md:p-6">
@@ -108,7 +108,7 @@ export default function AboutPage() {
                 </span>
                 <div className="min-w-0 flex-1">
                   <p className="text-[10px] font-bold uppercase tracking-label text-charcoal/55">A foundation built since 2003</p>
-                  <h3 className="mt-2 font-display text-xl font-semibold text-forest md:text-2xl">Our parent business</h3>
+                  <h3 className="mt-2 font-display text-xl font-semibold text-forest md:text-2xl">Our Parent Business</h3>
                   <p className="mt-4 text-sm leading-7 text-charcoal/70">Established in 2003, Patel Piyushkumar Kantilal has developed extensive experience in domestic agricultural trading, with a core focus on cumin seeds (Jeera) and Isabgol (Psyllium Husk).</p>
                   <p className="mt-5 text-sm leading-7 text-charcoal/70">Operating from the Agricultural Produce Market Committee (APMC), Unjha - one of India&apos;s prominent hubs for agricultural commodities and spices - the business has built practical knowledge of commodity sourcing, quality standards, market dynamics and customer relationships.</p>
                   <div className="mt-7 border-t border-charcoal/15 pt-5">

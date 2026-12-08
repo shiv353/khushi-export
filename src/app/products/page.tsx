@@ -13,8 +13,10 @@ export default function ProductsPage() {
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState("All products");
+  const [currentPage, setCurrentPage] = useState(1);
 
-  const categories = ["All products", "Spices", "Pulses", "Grains", "Powder"];
+  const categories = ["All products", "Whole Spices", "Pulses", "Grains", "Ground Spices"];
+  const pageSize = 12;
   const filteredProducts = useMemo(() => {
     const normalizedQuery = searchQuery.trim().toLowerCase();
 
@@ -30,6 +32,13 @@ export default function ProductsPage() {
       return matchesCategory && matchesSearch;
     });
   }, [activeCategory, searchQuery]);
+  const pageCount = Math.ceil(filteredProducts.length / pageSize);
+  const visibleProducts = filteredProducts.slice(
+    (currentPage - 1) * pageSize,
+    currentPage * pageSize,
+  );
+  const firstVisibleProduct = (currentPage - 1) * pageSize + 1;
+  const lastVisibleProduct = Math.min(currentPage * pageSize, filteredProducts.length);
 
   return (
     <>
@@ -57,7 +66,10 @@ export default function ProductsPage() {
                   <input
                     type="search"
                     value={searchQuery}
-                    onChange={(event) => setSearchQuery(event.target.value)}
+                    onChange={(event) => {
+                      setSearchQuery(event.target.value);
+                      setCurrentPage(1);
+                    }}
                     placeholder="Search products..."
                     aria-label="Search products"
                     className="h-12 w-full border border-charcoal/15 bg-white py-3 pl-11 pr-11 text-sm text-charcoal outline-none transition placeholder:text-charcoal/40 focus:border-forest focus:ring-2 focus:ring-gold/20"
@@ -65,7 +77,10 @@ export default function ProductsPage() {
                   {searchQuery && (
                     <button
                       type="button"
-                      onClick={() => setSearchQuery("")}
+                      onClick={() => {
+                        setSearchQuery("");
+                        setCurrentPage(1);
+                      }}
                       aria-label="Clear product search"
                       className="absolute right-2 top-1/2 grid size-8 -translate-y-1/2 place-items-center text-charcoal/45 hover:text-forest"
                     >
@@ -81,7 +96,10 @@ export default function ProductsPage() {
                     <button
                       key={category}
                       type="button"
-                      onClick={() => setActiveCategory(category)}
+                      onClick={() => {
+                        setActiveCategory(category);
+                        setCurrentPage(1);
+                      }}
                       aria-pressed={activeCategory === category}
                       className={`shrink-0 border px-4 py-2.5 text-[9px] font-bold uppercase tracking-[.13em] transition ${
                         activeCategory === category
@@ -95,8 +113,9 @@ export default function ProductsPage() {
                 </div>
               </div>
               <p className="mt-4 text-xs text-charcoal/50" aria-live="polite">
-                Showing {filteredProducts.length}{" "}
-                {filteredProducts.length === 1 ? "product" : "products"}
+                {filteredProducts.length > 0
+                  ? `Showing ${firstVisibleProduct}–${lastVisibleProduct} of ${filteredProducts.length} products`
+                  : "Showing 0 products"}
               </p>
             </Reveal>
 
@@ -106,7 +125,7 @@ export default function ProductsPage() {
                 data-reveal-sequence="row"
                 data-reveal-columns="4"
               >
-            {filteredProducts.map((product) => (
+            {visibleProducts.map((product) => (
               <Reveal
                 key={product.name}
                 className="h-full"
@@ -167,12 +186,54 @@ export default function ProductsPage() {
                   onClick={() => {
                     setSearchQuery("");
                     setActiveCategory("All products");
+                    setCurrentPage(1);
                   }}
                   className="mt-5 border border-forest px-5 py-3 text-[9px] font-bold uppercase tracking-[.13em] text-forest transition hover:bg-forest hover:text-white"
                 >
                   Clear filters
                 </button>
               </div>
+            )}
+            {pageCount > 1 && (
+              <nav
+                className="mt-10 flex flex-wrap items-center justify-center gap-2"
+                aria-label="Product pagination"
+              >
+                <button
+                  type="button"
+                  onClick={() => setCurrentPage((page) => page - 1)}
+                  disabled={currentPage === 1}
+                  className="border border-charcoal/15 bg-white px-4 py-2.5 text-xs font-semibold text-charcoal/70 transition hover:border-forest hover:text-forest disabled:cursor-not-allowed disabled:opacity-40"
+                >
+                  Previous
+                </button>
+                {Array.from({ length: pageCount }, (_, index) => index + 1).map(
+                  (page) => (
+                    <button
+                      key={page}
+                      type="button"
+                      onClick={() => setCurrentPage(page)}
+                      aria-label={`Go to page ${page}`}
+                      aria-current={currentPage === page ? "page" : undefined}
+                      className={`grid size-10 place-items-center border text-xs font-semibold transition ${
+                        currentPage === page
+                          ? "border-forest bg-forest text-white"
+                          : "border-charcoal/15 bg-white text-charcoal/70 hover:border-forest hover:text-forest"
+                      }`}
+                    >
+                      {page}
+                    </button>
+                  ),
+                )}
+                <button
+                  type="button"
+                  onClick={() => setCurrentPage((page) => page + 1)}
+                  disabled={currentPage === pageCount}
+                  className="border border-charcoal/15 bg-white px-4 py-2.5 text-xs font-semibold text-charcoal/70 transition hover:border-forest hover:text-forest disabled:cursor-not-allowed disabled:opacity-40"
+                >
+                  Next
+                </button>
+              </nav>
             )}
           </div>
         </section>

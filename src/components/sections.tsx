@@ -120,7 +120,7 @@ export function HeroSection() {
               className="border-ivory/50 text-ivory hover:bg-ivory/10"
             >
               <Link href="#inquiry">
-                Join With Us <ArrowUpRight size={15} />
+                Join Us <ArrowUpRight size={15} />
               </Link>
             </Button>
           </div>
@@ -571,7 +571,7 @@ export function ContactIntro() {
     <div className="mb-7">
       <p className="eyebrow">Start a conversation</p>
       <h2 className="section-title mt-3">
-        Looking for a reliable Indian export partner?
+        Looking for a Reliable Indian Export Partner?
       </h2>
       <p className="mt-4 max-w-lg text-sm leading-7 text-charcoal/65">
         Tell us a little about your business and product requirements. We’ll use
@@ -584,7 +584,7 @@ export function ContactIntro() {
             text: "For importers, wholesalers & distributors",
           },
           { icon: Wheat, text: "Spices, grains & pulses" },
-          { icon: Route, text: "Flexible conversations for global buyers" },
+          { icon: Route, text: "Flexible supply options for global buyers" },
         ].map(({ icon: Icon, text }) => (
           <div
             key={text}
@@ -621,14 +621,11 @@ export function Footer() {
             <span className="relative size-12 shrink-0">
               <Image src="/images/khushi-exim-logo.png" alt="" fill sizes="44px" className="object-contain" />
             </span>
-            <span className="leading-tight"><span className="block font-display text-xl">{company.name}</span><span className="mt-1 block text-[10px] font-bold uppercase tracking-[.16em] text-white/80">{company.tagline}</span></span>
+            <span className="leading-tight"><span className="block font-display text-xl">{company.name}</span></span>
           </Link>
           <p className="mt-4 max-w-xs text-sm leading-6 text-ivory/60">
             An Indian export business connecting buyers with spices, grains and
             pulses from India.
-          </p>
-          <p className="mt-5 text-[11px] font-bold uppercase tracking-[.18em] text-white/80">
-            Spices, grains &amp; pulses.
           </p>
         </div>
         <div>
