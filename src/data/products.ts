@@ -39,6 +39,14 @@ export const products: Product[] = [
     image: "/images/ground%20spices.avif",
     alt: "An assortment of ground Indian spices",
   },
+  {
+    name: "Flour",
+    category: "Flour",
+    description:
+      "Quality wheat, millet and pulse flours selected for consistent texture and dependable supply.",
+    image: "/images/grains.avif",
+    alt: "Assorted Indian flour and grain ingredients",
+  },
 ];
 
 export const productCategories = [
@@ -47,6 +55,7 @@ export const productCategories = [
   "Pulses",
   "Grains",
   "Ground Spices",
+  "Flour",
 ];
 
 export const catalogProducts: Product[] = [
@@ -71,6 +80,7 @@ export const catalogProducts: Product[] = [
   { name: "Star Anise", category: "Whole Spices", description: "Distinctive star-shaped star anise pods with a sweet, licorice-like aroma.", image: "/images/Star%20Anise.avif", alt: "Star anise pods" },
   { name: "Nutmeg", category: "Whole Spices", description: "Warm and aromatic whole nutmeg selected for culinary, spice and processing use.", image: "/images/Nutmeg.webp", alt: "Whole nutmeg spice" },
   { name: "Chickpeas", category: "Pulses", description: "Nutritious chickpeas selected for consistent size, quality and dependable bulk supply.", image: "/images/Chickpeas.avif", alt: "Chickpeas" },
+  { name: "Rajma (Kidney Beans)", category: "Pulses", description: "Kidney beans selected for consistent size, clean appearance and dependable bulk supply.", image: "/images/rajma.avif", alt: "Rajma or kidney beans" },
   { name: "Pigeon Peas (Toor Dal / Arhar Dal)", category: "Pulses", description: "Pigeon peas for traditional cooking and food processing, sourced with consistent quality.", image: "/images/Toor%20Dal.webp", alt: "Pigeon peas or toor dal" },
   { name: "Red Lentils (Masoor Dal)", category: "Pulses", description: "Red lentils selected for clean appearance, cooking quality and reliable supply.", image: "/images/Masoor%20Dal.jpg", alt: "Red lentils or masoor dal" },
   { name: "Green Gram (Moong Dal)", category: "Pulses", description: "Green gram pulses valued for freshness, nutrition and versatile culinary use.", image: "/images/Moong%20Dal.jpg", alt: "Green gram or moong dal" },
@@ -89,4 +99,11 @@ export const catalogProducts: Product[] = [
   { name: "Cumin Powder", category: "Ground Spices", description: "Finely ground cumin powder with a warm, earthy aroma for cooking and spice blends.", image: "/images/Cumin%20Powder.webp", alt: "Cumin powder" },
   { name: "Moringa Powder", category: "Ground Spices", description: "Green moringa leaf powder selected for nutritional food and ingredient applications.", image: "/images/Moringa%20Powder.jpeg", alt: "Moringa powder" },
   { name: "Psyllium Husk", category: "Ground Spices", description: "Clean psyllium husk supplied for food, dietary and industrial applications.", image: "/images/Psyllium%20Husk.webp", alt: "Psyllium husk" },
+  { name: "Whole Wheat Flour", category: "Flour", description: "Whole wheat flour milled for consistent texture, natural nutrition and versatile food use.", image: "/images/Whole%20Wheat%20Flour.webp", alt: "Whole wheat flour" },
+  { name: "Millet Flour", category: "Flour", description: "Nutritious millet flour suitable for traditional foods, baking and food processing.", image: "/images/Millet%20Flour.jpeg", alt: "Millet flour" },
+  { name: "Bajra Flour", category: "Flour", description: "Pearl millet flour selected for fine texture and dependable bulk supply.", image: "/images/Bajra%20Flour.jpeg", alt: "Bajra flour" },
+  { name: "Ragi Flour", category: "Flour", description: "Finger millet flour supplied for nutritious foods and versatile culinary applications.", image: "/images/Ragi%20Flour.jpeg", alt: "Ragi flour" },
+  { name: "Jowar Flour", category: "Flour", description: "Sorghum flour milled for consistent quality and traditional and modern food preparations.", image: "/images/Jowar%20Flour.jpeg", alt: "Jowar flour" },
+  { name: "Chickpea Flour (Besan)", category: "Flour", description: "Chickpea flour, commonly known as besan, selected for cooking and food-processing applications.", image: "/images/Chickpea%20Flour%20(Besan).jpeg", alt: "Chickpea flour or besan" },
+  { name: "Corn Flour", category: "Flour", description: "Fine corn flour suitable for baking, cooking, thickening and industrial food use.", image: "/images/Corn%20Flour.jpeg", alt: "Corn flour" },
 ];

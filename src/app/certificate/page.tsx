@@ -73,7 +73,7 @@ export default function CertificatePage() {
         <section className="bg-forest-deep py-14 text-center text-ivory md:py-20">
           <div className="section-wrap">
             <p className="eyebrow !text-white/80">Documents &amp; credentials</p>
-            <h1 className="mx-auto mt-3 max-w-4xl font-display text-4xl leading-tight tracking-tight text-ivory md:text-6xl">Compliance, made <span className="italic text-white/80">clear.</span></h1>
+            <h1 className="mx-auto mt-3 max-w-4xl font-display text-4xl leading-tight tracking-tight text-ivory md:text-6xl">Compliance, Made <span className="italic text-white/80">Clear.</span></h1>
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-ivory/70 md:text-base">We believe in clear conversations and accurate information for every buyer and market.</p>
           </div>
         </section>
@@ -81,7 +81,7 @@ export default function CertificatePage() {
           <div className="section-wrap">
             <Reveal className="mx-auto max-w-3xl text-center">
               <p className="eyebrow">Our credentials</p>
-              <h2 className="section-title mt-3">Documents for informed partnerships</h2>
+              <h2 className="section-title mt-3">Documents for Informed Partnerships</h2>
               <p className="section-copy mx-auto">We’re committed to clear, reliable trade documentation. Contact our team to discuss the business and product documents relevant to your requirements and destination market.</p>
             </Reveal>
             <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
