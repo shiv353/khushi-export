@@ -212,7 +212,7 @@ export function AboutSection({ standalone = false }: { standalone?: boolean }) {
             </h2>
           ) : (
             <h2 className="section-title mt-4 max-w-2xl">
-            Khushi Exim - bringing India’s finest spices, grains & pulses to the world.
+            Khushi Exim - Bringing India’s Finest Spices, Grains & Pulses to the World.
             </h2>
           )}
           <p className="section-copy">
@@ -275,7 +275,7 @@ export function WhyChooseUs() {
       <div className="section-wrap relative z-10">
         <Reveal className="mx-auto max-w-2xl text-center">
           <p className="eyebrow !text-white/80">A considered way to work together</p>
-          <h2 className="section-title mt-3 !text-white">Why choose Khushi Exim?</h2>
+          <h2 className="section-title mt-3 !text-white">Why Choose Khushi Exim?</h2>
           <p className="section-copy mx-auto !text-white/75">
             Built around the qualities that matter in a dependable spice
             sourcing relationship.
@@ -313,7 +313,7 @@ export function ProductSection() {
             <p className="eyebrow">
               From everyday essentials to fragrant specialties
             </p>
-            <h2 className="section-title mt-3">Explore our products</h2>
+            <h2 className="section-title mt-3">Explore Our Products</h2>
             <p className="section-copy max-w-xl">
               Explore our spices, grains, pulses and powders, and
               contact us for current product specifications and availability.
@@ -413,7 +413,7 @@ export function GrowthSection() {
             Our aim
           </p>
           <h2 className="mt-3 font-display text-4xl leading-tight md:text-5xl">
-            A thoughtful vision for growth.
+            A Thoughtful Vision for Growth.
           </h2>
           <p className="mt-4 max-w-xl text-sm leading-7 text-ivory/65">
             As a new brand, we are building toward a future grounded in stronger
@@ -474,9 +474,9 @@ export function CertificationSection() {
     <section id="certifications" className="bg-cream py-20 md:py-24">
       <div className="section-wrap">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="eyebrow">Documents & business credentials</p>
+          <p className="eyebrow">Documents & Business Credentials</p>
           <h2 className="section-title mt-3">
-            Certifications & business credentials
+            Certifications & Business credentials
           </h2>
           <p className="section-copy mx-auto">
             Current export credentials supporting transparent and informed buyer conversations.

@@ -52,9 +52,9 @@ export const products: Product[] = [
 export const productCategories = [
   "All products",
   "Whole Spices",
+  "Ground Spices",
   "Pulses",
   "Grains",
-  "Ground Spices",
   "Flour",
 ];
 

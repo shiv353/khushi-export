@@ -15,7 +15,7 @@ export default function ProductsPage() {
   const [activeCategory, setActiveCategory] = useState("All products");
   const [currentPage, setCurrentPage] = useState(1);
 
-  const categories = ["All products", "Whole Spices", "Pulses", "Grains", "Ground Spices", "Flour"];
+  const categories = ["All products", "Whole Spices","Ground Spices", "Pulses", "Grains", "Flour"];
   const pageSize = 12;
   const filteredProducts = useMemo(() => {
     const normalizedQuery = searchQuery.trim().toLowerCase();
