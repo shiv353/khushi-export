@@ -20,12 +20,17 @@ body { background: #FFFFFF; color: #0D281D; font-family: var(--font-jakarta), Ar
 [data-reveal-sequence="row"] > [data-reveal-direction="left"] { transition-delay: 0ms; }
 @media (min-width: 640px) {
   [data-reveal-sequence="row"][data-reveal-columns="3"] > :nth-child(2n),
-  [data-reveal-sequence="row"][data-reveal-columns="4"] > :nth-child(2n) { transition-delay: 90ms; }
+  [data-reveal-sequence="row"][data-reveal-columns="4"] > :nth-child(2n),
+  [data-reveal-sequence="row"][data-reveal-columns="5"] > :nth-child(2n) { transition-delay: 90ms; }
 }
 @media (min-width: 1024px) {
   [data-reveal-sequence="row"][data-reveal-columns="4"] > :nth-child(4n + 2) { transition-delay: 90ms; }
   [data-reveal-sequence="row"][data-reveal-columns="4"] > :nth-child(4n + 3) { transition-delay: 180ms; }
   [data-reveal-sequence="row"][data-reveal-columns="4"] > :nth-child(4n + 4) { transition-delay: 270ms; }
+  [data-reveal-sequence="row"][data-reveal-columns="5"] > :nth-child(5n + 2) { transition-delay: 90ms; }
+  [data-reveal-sequence="row"][data-reveal-columns="5"] > :nth-child(5n + 3) { transition-delay: 180ms; }
+  [data-reveal-sequence="row"][data-reveal-columns="5"] > :nth-child(5n + 4) { transition-delay: 270ms; }
+  [data-reveal-sequence="row"][data-reveal-columns="5"] > :nth-child(5n + 5) { transition-delay: 360ms; }
   [data-reveal-sequence="row"][data-reveal-columns="3"] > :nth-child(2n) { transition-delay: 0ms; }
   [data-reveal-sequence="row"][data-reveal-columns="3"] > :nth-child(3n + 2) { transition-delay: 90ms; }
   [data-reveal-sequence="row"][data-reveal-columns="3"] > :nth-child(3n + 3) { transition-delay: 180ms; }

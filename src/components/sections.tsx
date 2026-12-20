@@ -342,9 +342,9 @@ export function ProductSection() {
           ))}
         </div> */}
         <div
-          className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
+          className="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-5"
           data-reveal-sequence="row"
-          data-reveal-columns="3"
+          data-reveal-columns="5"
         >
           {products.map((product) => (
             <Reveal

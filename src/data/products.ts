@@ -16,6 +16,14 @@ export const products: Product[] = [
     alt: "An assortment of whole Indian spices",
   },
   {
+    name: "Ground Spices",
+    category: "Ground Spices",
+    description:
+      "Ground spices and guar gum powder for culinary and industrial applications.",
+    image: "/images/ground%20spices.avif",
+    alt: "An assortment of ground Indian spices",
+  },
+  {
     name: "Grains",
     category: "Grains",
     description:
@@ -32,20 +40,12 @@ export const products: Product[] = [
     alt: "Assorted pulses",
   },
   {
-    name: "Ground Spices",
-    category: "Ground Spices",
-    description:
-      "Ground spices and guar gum powder for culinary and industrial applications.",
-    image: "/images/ground%20spices.avif",
-    alt: "An assortment of ground Indian spices",
-  },
-  {
     name: "Flour",
     category: "Flour",
     description:
       "Quality wheat, millet and pulse flours selected for consistent texture and dependable supply.",
-    image: "/images/grains.avif",
-    alt: "Assorted Indian flour and grain ingredients",
+    image: "/images/flour.webp",
+    alt: "Assorted Indian flours",
   },
 ];
 
