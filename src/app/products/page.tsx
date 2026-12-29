@@ -49,7 +49,7 @@ export default function ProductsPage() {
             <p className="eyebrow">Our product range</p>
             <h1 className="section-title mt-3">Products from India</h1>
             <p className="section-copy max-w-2xl">
-              Explore our range of spices, grains, pulses and powders.
+              Explore our range of Spices, Grains, Pulses and Powders.
               Contact us to discuss product specifications, grades and availability.
             </p>
           </Reveal>

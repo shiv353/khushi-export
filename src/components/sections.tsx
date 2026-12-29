@@ -595,16 +595,16 @@ export function ContactIntro() {
           </div>
         ))}
       </div>
-      <div className="mt-5 space-y-2 border-l-2 border-gold pl-4 text-[10px] leading-5 text-charcoal/65">
-        <a href={company.phones[0].href} className="flex items-start gap-2 hover:text-forest">
-          <Phone size={13} className="mt-0.5 shrink-0 text-forest" />
+      <div className="mt-5 space-y-3 border-l-2 border-gold pl-4 text-sm font-bold leading-6 text-charcoal/90 md:text-[15px]">
+        <a href={company.phones[0].href} className="flex items-start gap-2 font-semibold hover:text-forest">
+          <Phone size={15} className="mt-0.5 shrink-0 text-forest" />
           {company.phones.map((phone) => phone.label).join(" · ")}
         </a>
-        <a href={company.emailHref} className="flex items-start gap-2 break-all hover:text-forest">
-          <Mail size={13} className="mt-0.5 shrink-0 text-forest" /> {company.email}
+        <a href={company.emailHref} className="flex items-start gap-2 break-all font-semibold hover:text-forest">
+          <Mail size={15} className="mt-0.5 shrink-0 text-forest" /> {company.email}
         </a>
-        <p className="flex items-start gap-2">
-          <MapPin size={13} className="mt-0.5 shrink-0 text-forest" />
+        <p className="flex items-start gap-2 font-medium">
+          <MapPin size={15} className="mt-0.5 shrink-0 text-forest" />
           <span>{company.address.join(" ")}</span>
         </p>
       </div>
@@ -624,8 +624,8 @@ export function Footer() {
             <span className="leading-tight"><span className="block font-display text-xl">{company.name}</span></span>
           </Link>
           <p className="mt-4 max-w-xs text-sm leading-6 text-ivory/60">
-            An Indian export business connecting buyers with spices, grains and
-            pulses from India.
+            An Indian Export Business Connecting Buyers with Spices, Grains and
+            Pulses from India.
           </p>
         </div>
         <div>
